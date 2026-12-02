@@ -41,14 +41,14 @@
 
 ---
 
-layout=compact&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa" width="48%" />
-
 ## 📊 ANALYTICS
 
 <p align="center">
-  <img src="https://readme-stats-taupe-two.vercel.app/api?username=Svann70&show_icons=true&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff" width="48%" />
-  <img src="https://readme-stats-taupe-two.vercel.app/api/top-langs/?username=Svann70&layout=compact&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Svann70&theme=transparent" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Svann70&theme=transparent" width="48%" />
 </p>
+
+---
 
 ## 🔥 CONTRIBUTION STREAK
 
