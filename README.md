@@ -44,10 +44,12 @@
 ## 📊 ANALYTICS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Svann70&show_icons=true&theme=transparent&hide_border=true&v=1" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Svann70&layout=compact&theme=transparent&hide_border=true&v=1" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Svann70&theme=transparent" width="100%" />
 </p>
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Svann70&theme=transparent" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Svann70&theme=transparent" width="48%" />
+</p>
 
 ## 🔥 CONTRIBUTION STREAK
 
