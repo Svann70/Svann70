@@ -44,8 +44,8 @@
 ## 📊 ANALYTICS
 
 <p align="center">
-  <img src="https://github-readme-stats-taupe-two.vercel.app/api?username=Svann70&show_icons=true&theme=transparent&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats-taupe-two.vercel.app/api/top-langs/?username=Svann70&layout=compact&theme=transparent&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Svann70&show_icons=true&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Svann70&layout=compact&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa" width="48%" />
 </p>
 
 ## 🔥 CONTRIBUTION STREAK
