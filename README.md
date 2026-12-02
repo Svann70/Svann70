@@ -44,8 +44,8 @@
 ## 📊 ANALYTICS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Svann70&show_icons=true&theme=transparent&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Svann70&layout=compact&theme=transparent&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Svann70&show_icons=true&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Svann70&layout=compact&bg_color=00000000&hide_border=true&title_color=ffffff&text_color=a1a1aa" width="48%" />
 </p>
 
 ---
@@ -53,5 +53,5 @@
 ## 📈 CONTRIBUTION GRAPH
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Svann70&theme=transparent&hide_border=true&color=888888&line=a1a1aa&point=ffffff" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Svann70&bg_color=transparent&hide_border=true&color=ffffff&line=a1a1aa&point=ffffff&hide_title=true" width="100%" />
 </p>
